@@ -1,0 +1,6 @@
+{
+  "name": "SkyDrift",
+  "description": "High-speed arcade car racing with floating mystery gift boxes and double-tap sky flight.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
